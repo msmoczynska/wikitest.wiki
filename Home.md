@@ -3,7 +3,8 @@
 
 [**Ibexa blog**](https://www.ibexa.co/blog)
 
-`ezplatform:
+`
+ezplatform:
     system:
         site_group:
             pagelayout: '@ezdesign/pagelayout.html.twig'
@@ -26,4 +27,5 @@
                     article:
                         template: '@ezdesign/line/article.html.twig'
                         match:
-                            Identifier\ContentType: [article]`
+                            Identifier\ContentType: [article]
+`
