@@ -15,3 +15,5 @@ This is how you get the support portal running locally
 ## Some sub chapter
 a
 sadfasdf
+
+[relative link](Home.md)
