@@ -20,3 +20,6 @@ sadfasdf
 
 Image inside wiki repo:
 ![image inside wiki repo](https://raw.githubusercontent.com/wiki/msmoczynska/wikitest/images/vbanner.jpg)
+
+Download a pdf from wiki repo : [download](files/eZ\ Platform\ Developer\ Training.pdf)
+Links to other wikipages must be absolute ? like to [Home](https://github.com/msmoczynska/wikitest/wiki)
