@@ -16,4 +16,7 @@ This is how you get the support portal running locally
 a
 sadfasdf
 
-[relative link](Home.md)
+[relative link to file in wiki](Home.md)
+
+Image inside wiki repo:
+![image inside wiki repo](https://raw.githubusercontent.com/wiki/msmoczynska/wikitest/images/vbanner.jpg)
