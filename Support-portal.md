@@ -24,4 +24,6 @@ Image inside wiki repo:
 
 
 Download a pdf from wiki repo : [download](files/eZ%20Platform%20Developer%20Training.pdf)
+
+
 Links to other wikipages must be absolute ? like to [Home](https://github.com/msmoczynska/wikitest/wiki)
