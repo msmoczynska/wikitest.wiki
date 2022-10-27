@@ -16,14 +16,18 @@ This is how you get the support portal running locally
 a
 sadfasdf
 
-[relative link to file in wiki](Home.md)
+[relative link to file in wiki](Home.md)<br/>
+[relative link to file2 in wiki](files/test2.pdf)<br/>
 
 
-Image inside wiki repo:
-![image inside wiki repo](https://raw.githubusercontent.com/wiki/msmoczynska/wikitest/images/vbanner.jpg)
+Image inside wiki repo(absolute):
+![image inside wiki repo(absolute)](https://raw.githubusercontent.com/wiki/msmoczynska/wikitest/images/vbanner.jpg)<br/>
+Image inside wiki repo(relative):
+![image inside wiki repo(relative)](images/vbanner.jpg)<br/>
 
 
-Download a pdf from wiki repo : [download](files/eZ%20Platform%20Developer%20Training.pdf)
+Download a pdf from wiki repo(url encoded) : [download](files/eZ%20Platform%20Developer%20Training.pdf)<br/>
+Download a pdf from wiki repo(no url encoded) : [download](files/eZ Platform Developer Training.pdf)<br/>
 
 
 Links to other wikipages must be absolute ? like to [Home](https://github.com/msmoczynska/wikitest/wiki)
