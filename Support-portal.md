@@ -25,9 +25,13 @@ Image inside wiki repo(absolute):
 Image inside wiki repo(relative):
 ![image inside wiki repo(relative)](images/vbanner.jpg)<br/>
 
+test2
+![my caption2](https://via.placeholder.com/550x300.png/09f/fff) </br>
+![my caption2](https://via.placeholder.com/550x300.png) </br>
 
-Download a pdf from wiki repo(url encoded) : [download](files/eZ%20Platform%20Developer%20Training.pdf)<br/>
-Download a pdf from wiki repo(no url encoded) : [download](files/eZ Platform Developer Training.pdf)<br/>
+
+Download a pdf from wiki repo(special characters must be url encoded) : [download](files/eZ%20Platform%20Developer%20Training.pdf)<br/>
+
 
 
 Links to other wikipages must be absolute ? like to [Home](https://github.com/msmoczynska/wikitest/wiki)
