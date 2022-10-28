@@ -26,7 +26,7 @@ Image inside wiki repo(relative):
 ![image inside wiki repo(relative)](images/vbanner.jpg)<br/>
 
 test2
-![my caption2](https://via.placeholder.com/550x300.png/09f/fff) </br>
+![my caption2](https://via.placeholder.com/550x300/09f/fff.png) </br>
 ![my caption2](https://via.placeholder.com/550x300.png) </br>
 
 
